@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#cf292e">
+  <title>Messages to Noles</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <div class="flags" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="title-row">
+        <svg class="taco" viewBox="0 0 100 100" aria-hidden="true">
+          <g stroke="#40230f" stroke-width="3.2" stroke-linejoin="round">
+            <path fill="#208c4e" d="M8 64 6 52 15 47 15 37 26 35 31 25 42 28 50 19 60 28 72 27 77 38 90 40 89 52 95 58 88 71Z"/>
+            <path fill="#b84829" d="M12 63Q16 36 43 35T87 60L88 72H13Z"/>
+            <path fill="#ff5334" d="m22 46 11-4 7 9-12 5ZM56 37l12 4-3 12-11-4Z"/>
+            <path fill="#ffd14f" d="M7 72Q7 27 48 27T93 72Q52 90 7 72Z"/>
+            <path fill="none" stroke="#e69724" d="M14 67Q18 37 47 36"/>
+          </g>
+          <g fill="#bb6c23"><circle cx="24" cy="62" r="2"/><circle cx="40" cy="45" r="2"/><circle cx="60" cy="58" r="2.5"/><circle cx="76" cy="70" r="2"/><circle cx="39" cy="75" r="2"/><circle cx="53" cy="69" r="1.5"/><circle cx="67" cy="48" r="1.5"/></g>
+        </svg>
+        <h1>Messages<br>to <em>Noles!</em></h1>
+        <svg class="sombrero" viewBox="0 0 110 100" aria-hidden="true">
+          <g stroke="#40230f" stroke-width="3.2" stroke-linejoin="round">
+            <ellipse cx="55" cy="67" rx="51" ry="19" fill="#f6ba37"/>
+            <path fill="#ffe08a" d="M29 64 38 25Q40 16 50 20L63 20Q70 17 73 28L83 64Q55 80 29 64Z"/>
+            <path fill="#d52a3f" d="M32 53Q55 64 80 53L83 64Q55 80 29 64Z"/>
+            <path fill="none" stroke="#147d54" d="M8 68q8-8 16 4t16 2 16 4 16-4 16-2 14-8"/>
+            <path fill="none" stroke="#fff0ad" stroke-width="2" d="m37 60 7 7 9-4 9 6 9-7 7-2"/>
+          </g>
+        </svg>
+      </div>
+      <div class="stripe" aria-hidden="true"></div>
+    </header>
+
+    <section class="board-section" aria-labelledby="board-title">
+      <div class="board-heading"><h2 id="board-title" tabindex="-1">Noles’ message board</h2><span id="board-badge">EXAMPLE</span></div>
+      <div class="board-frame"><div class="board-screen"><canvas id="board" width="64" height="32" role="img" aria-label="Animated example LED board"></canvas><div class="pixel-grid" aria-hidden="true"></div></div></div>
+      <p class="board-caption" id="board-caption">Example message · Mexico City time · sample temperature</p>
+      <p id="board-transcript" class="sr-only"></p>
+      <button id="replay" class="text-button replay" type="button">↻ Replay message</button>
+    </section>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+
+    <section id="gate" class="form-panel" aria-labelledby="gate-title">
+      <h2 id="gate-title">Family access</h2>
+      <form id="password-form">
+        <label for="password">Family password</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button id="unlock" type="submit">Enter <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+
+    <section id="compose" class="form-panel" aria-labelledby="compose-title" hidden>
+      <div class="section-head"><h2 id="compose-title">Send a message</h2><button type="button" class="text-button" id="lock">Lock page</button></div>
+      <form id="message-form">
+        <label for="sender">Your name</label>
+        <input id="sender" name="sender" type="text" autocomplete="given-name" maxlength="12" required>
+        <div class="field-head"><label for="message">Message to Noles</label><span id="count" aria-hidden="true">0/140</span></div>
+        <textarea id="message" name="message" rows="4" maxlength="140" aria-describedby="translation-note" required></textarea>
+        <p id="translation-note" class="field-note">Your message will also appear in Spanish.</p>
+        <button id="send" type="submit">Send message <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+    <footer><span aria-hidden="true">✦</span> Hecho con amor <span aria-hidden="true">✦</span></footer>
+  </main>
+</body>
+</html>
